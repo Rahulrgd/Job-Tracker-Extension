@@ -18,3 +18,7 @@
 ## Bugs to be fixed?
 + + Sometime too long description will through 401 status. Which leads to confusion.
 + + Same job can be added multiple times. So be carefull, till it gets fixed.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
